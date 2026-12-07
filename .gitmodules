@@ -1,0 +1,3 @@
+[submodule "methics-iot"]
+	path = methics-iot
+	url = https://github.com/KimbaGit/methics-iot.git
